@@ -1,0 +1,17 @@
+[project]
+name = "foundation-explore"
+version = "0.1.0"
+description = "Open exploration of time-series foundation models beyond forecasting: capabilities, licences, and weight adaptation"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Data loaders, vintage layer and model wrappers, pinned by commit. Never edit
+    # foundation-forecast from here; bump the pin deliberately.
+    "foundation-forecast @ git+https://github.com/vrraiv/foundation-forecast.git@b0369a77ff349d40fc68efd190c4a30ed11983d1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.uv]
+package = false

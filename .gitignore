@@ -1,0 +1,14 @@
+/data/
+/runs/
+/checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.parquet
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
+/CLAUDE.md
